@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReaperZombieApparelDropsConfiguration xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Enabled>true</Enabled>
+  <DropChancePercent>25</DropChancePercent>
+  <DropDelaySeconds>0.15</DropDelaySeconds>
+  <DropRadius>1.5</DropRadius>
+  <RequireLocationMatch>false</RequireLocationMatch>
+  <AllowWhenNoLocationMatch>true</AllowWhenNoLocationMatch>
+  <LocationMatchRadius>450</LocationMatchRadius>
+  <DebugLogs>false</DebugLogs>
+  <ChatPrefix>[Loot]</ChatPrefix>
+  <BroadcastRareDrops>false</BroadcastRareDrops>
+  <RareBroadcastWeight>3</RareBroadcastWeight>
+  <LocationKeywords>
+    <string>Heritage</string>
+    <string>Military</string>
+    <string>Base</string>
+    <string>Outpost</string>
+    <string>Bunker</string>
+    <string>Airfield</string>
+    <string>Airport</string>
+    <string>Checkpoint</string>
+    <string>Coalition</string>
+    <string>Police</string>
+    <string>Prison</string>
+    <string>Research</string>
+  </LocationKeywords>
+  <Drops>
+    <ZombieDropItem>
+      <Id>37321</Id>
+      <Amount>1</Amount>
+      <Weight>18</Weight>
+      <Name>MF-UNTAR</Name>
+    </ZombieDropItem>
+    <ZombieDropItem>
+      <Id>37322</Id>
+      <Amount>1</Amount>
+      <Weight>12</Weight>
+      <Name>MF-UNTAR + Bags</Name>
+    </ZombieDropItem>
+    <ZombieDropItem>
+      <Id>37333</Id>
+      <Amount>1</Amount>
+      <Weight>24</Weight>
+      <Name>Scav Vest</Name>
+    </ZombieDropItem>
+    <ZombieDropItem>
+      <Id>37314</Id>
+      <Amount>1</Amount>
+      <Weight>20</Weight>
+      <Name>DIY IDEA</Name>
+    </ZombieDropItem>
+    <ZombieDropItem>
+      <Id>37334</Id>
+      <Amount>1</Amount>
+      <Weight>20</Weight>
+      <Name>SOE</Name>
+    </ZombieDropItem>
+    <ZombieDropItem>
+      <Id>37335</Id>
+      <Amount>1</Amount>
+      <Weight>14</Weight>
+      <Name>Triton</Name>
+    </ZombieDropItem>
+    <ZombieDropItem>
+      <Id>37345</Id>
+      <Amount>1</Amount>
+      <Weight>10</Weight>
+      <Name>LBT</Name>
+    </ZombieDropItem>
+    <ZombieDropItem>
+      <Id>37478</Id>
+      <Amount>1</Amount>
+      <Weight>18</Weight>
+      <Name>T-Bag</Name>
+    </ZombieDropItem>
+    <ZombieDropItem>
+      <Id>37473</Id>
+      <Amount>1</Amount>
+      <Weight>16</Weight>
+      <Name>VKBO</Name>
+    </ZombieDropItem>
+    <ZombieDropItem>
+      <Id>37479</Id>
+      <Amount>1</Amount>
+      <Weight>12</Weight>
+      <Name>Comm 2</Name>
+    </ZombieDropItem>
+    <ZombieDropItem>
+      <Id>37470</Id>
+      <Amount>1</Amount>
+      <Weight>12</Weight>
+      <Name>MBSS</Name>
+    </ZombieDropItem>
+    <ZombieDropItem>
+      <Id>37474</Id>
+      <Amount>1</Amount>
+      <Weight>8</Weight>
+      <Name>Day Pack</Name>
+    </ZombieDropItem>
+    <ZombieDropItem>
+      <Id>37472</Id>
+      <Amount>1</Amount>
+      <Weight>8</Weight>
+      <Name>Berkut</Name>
+    </ZombieDropItem>
+    <ZombieDropItem>
+      <Id>37476</Id>
+      <Amount>1</Amount>
+      <Weight>8</Weight>
+      <Name>Scav Backpack</Name>
+    </ZombieDropItem>
+    <ZombieDropItem>
+      <Id>37477</Id>
+      <Amount>1</Amount>
+      <Weight>4</Weight>
+      <Name>Tri-Zip</Name>
+    </ZombieDropItem>
+    <ZombieDropItem>
+      <Id>37471</Id>
+      <Amount>1</Amount>
+      <Weight>2</Weight>
+      <Name>Pilgrim</Name>
+    </ZombieDropItem>
+    <ZombieDropItem>
+      <Id>37475</Id>
+      <Amount>1</Amount>
+      <Weight>1</Weight>
+      <Name>Raid Backpack</Name>
+    </ZombieDropItem>
+    <ZombieDropItem>
+      <Id>37436</Id>
+      <Amount>1</Amount>
+      <Weight>14</Weight>
+      <Name>SSh-68</Name>
+    </ZombieDropItem>
+    <ZombieDropItem>
+      <Id>37437</Id>
+      <Amount>1</Amount>
+      <Weight>12</Weight>
+      <Name>UNTAR Helmet</Name>
+    </ZombieDropItem>
+    <ZombieDropItem>
+      <Id>37401</Id>
+      <Amount>1</Amount>
+      <Weight>10</Weight>
+      <Name>6B47</Name>
+    </ZombieDropItem>
+    <ZombieDropItem>
+      <Id>37400</Id>
+      <Amount>1</Amount>
+      <Weight>10</Weight>
+      <Name>6B47 Flora</Name>
+    </ZombieDropItem>
+    <ZombieDropItem>
+      <Id>37439</Id>
+      <Amount>1</Amount>
+      <Weight>6</Weight>
+      <Name>ACHHC Black</Name>
+    </ZombieDropItem>
+    <ZombieDropItem>
+      <Id>37440</Id>
+      <Amount>1</Amount>
+      <Weight>6</Weight>
+      <Name>ACHHC Green</Name>
+    </ZombieDropItem>
+    <ZombieDropItem>
+      <Id>37441</Id>
+      <Amount>1</Amount>
+      <Weight>4</Weight>
+      <Name>ULACH Black</Name>
+    </ZombieDropItem>
+    <ZombieDropItem>
+      <Id>37448</Id>
+      <Amount>1</Amount>
+      <Weight>4</Weight>
+      <Name>ULACH Green</Name>
+    </ZombieDropItem>
+    <ZombieDropItem>
+      <Id>37408</Id>
+      <Amount>1</Amount>
+      <Weight>1</Weight>
+      <Name>Altyn</Name>
+    </ZombieDropItem>
+    <ZombieDropItem>
+      <Id>37431</Id>
+      <Amount>1</Amount>
+      <Weight>1</Weight>
+      <Name>Maska 1Sch</Name>
+    </ZombieDropItem>
+    <ZombieDropItem>
+      <Id>37546</Id>
+      <Amount>1</Amount>
+      <Weight>8</Weight>
+      <Name>GP-7 Gasmask</Name>
+    </ZombieDropItem>
+    <ZombieDropItem>
+      <Id>37541</Id>
+      <Amount>1</Amount>
+      <Weight>18</Weight>
+      <Name>Balaclava</Name>
+    </ZombieDropItem>
+    <ZombieDropItem>
+      <Id>37540</Id>
+      <Amount>1</Amount>
+      <Weight>14</Weight>
+      <Name>Momex</Name>
+    </ZombieDropItem>
+    <ZombieDropItem>
+      <Id>37543</Id>
+      <Amount>1</Amount>
+      <Weight>10</Weight>
+      <Name>Ghost</Name>
+    </ZombieDropItem>
+    <ZombieDropItem>
+      <Id>37554</Id>
+      <Amount>1</Amount>
+      <Weight>12</Weight>
+      <Name>Shemagh Green</Name>
+    </ZombieDropItem>
+    <ZombieDropItem>
+      <Id>37561</Id>
+      <Amount>1</Amount>
+      <Weight>12</Weight>
+      <Name>Shemagh Tan</Name>
+    </ZombieDropItem>
+    <ZombieDropItem>
+      <Id>37557</Id>
+      <Amount>1</Amount>
+      <Weight>3</Weight>
+      <Name>PNV-10T</Name>
+    </ZombieDropItem>
+    <ZombieDropItem>
+      <Id>37556</Id>
+      <Amount>1</Amount>
+      <Weight>1</Weight>
+      <Name>GPNVG-18 Black</Name>
+    </ZombieDropItem>
+    <ZombieDropItem>
+      <Id>37555</Id>
+      <Amount>1</Amount>
+      <Weight>1</Weight>
+      <Name>GPNVG-18 Tan</Name>
+    </ZombieDropItem>
+    <ZombieDropItem>
+      <Id>37558</Id>
+      <Amount>1</Amount>
+      <Weight>10</Weight>
+      <Name>GSSh-01</Name>
+    </ZombieDropItem>
+    <ZombieDropItem>
+      <Id>37559</Id>
+      <Amount>1</Amount>
+      <Weight>5</Weight>
+      <Name>Peltor ComTac</Name>
+    </ZombieDropItem>
+    <ZombieDropItem>
+      <Id>37351</Id>
+      <Amount>1</Amount>
+      <Weight>16</Weight>
+      <Name>Armor Plate Class 1</Name>
+    </ZombieDropItem>
+    <ZombieDropItem>
+      <Id>37352</Id>
+      <Amount>1</Amount>
+      <Weight>14</Weight>
+      <Name>Armor Plate Class 2</Name>
+    </ZombieDropItem>
+    <ZombieDropItem>
+      <Id>37353</Id>
+      <Amount>1</Amount>
+      <Weight>10</Weight>
+      <Name>Armor Plate Class 3</Name>
+    </ZombieDropItem>
+    <ZombieDropItem>
+      <Id>37354</Id>
+      <Amount>1</Amount>
+      <Weight>6</Weight>
+      <Name>Armor Plate Class 4</Name>
+    </ZombieDropItem>
+    <ZombieDropItem>
+      <Id>37355</Id>
+      <Amount>1</Amount>
+      <Weight>3</Weight>
+      <Name>Armor Plate Class 5</Name>
+    </ZombieDropItem>
+    <ZombieDropItem>
+      <Id>37356</Id>
+      <Amount>1</Amount>
+      <Weight>1</Weight>
+      <Name>Armor Plate Class 6</Name>
+    </ZombieDropItem>
+  </Drops>
+</ReaperZombieApparelDropsConfiguration>
